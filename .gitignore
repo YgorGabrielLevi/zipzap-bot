@@ -1,0 +1,35 @@
+# NUNCA subir para o GitHub
+
+# Sessão do WhatsApp (dá acesso ao número do bot)
+auth/
+
+# Chave do Mercado Pago
+mercadopago-token.txt
+
+# Dados de clientes e do funcionamento do bot (ficam só no PC)
+licencas.json
+interessados.json
+ranking.json
+baralhos.json
+grupos.json
+grupos-salvos.json
+erros.log
+status.txt
+baixados/
+baixar*.json
+
+# Dependências (reinstaladas pelo iniciar.bat)
+node_modules/
+
+# Arquivos temporários
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# arquivos da nuvem (só no PC / na VM)
+chave.key
+ip.txt
+atualizacoes.log
+aviso-agendado.json
+responder-pendente.json

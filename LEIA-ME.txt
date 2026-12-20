@@ -1,0 +1,72 @@
+BOT DE JOGOS PARA WHATSAPP — COMO RODAR NO PC
+================================================
+
+ANTES DE TUDO
+-------------
+- O chip do bot ((número do bot)) precisa estar com o WhatsApp
+  (ou WhatsApp Business) ATIVADO num celular.
+- Instale o Node.js (versão LTS) no PC: https://nodejs.org
+  (é só baixar e clicar em Avançar até terminar)
+
+PASSO A PASSO
+-------------
+1. Extraia esta pasta (bot-jogos) em algum lugar do PC, ex.: Área de Trabalho.
+
+2. Windows: dê dois cliques em "iniciar.bat".
+   Mac/Linux: abra o Terminal na pasta e digite:  npm install  e depois  npm start
+
+   Na primeira vez ele instala as dependências (demora 1-2 minutos).
+
+3. Vai aparecer na tela um CÓDIGO DE PAREAMENTO (8 letras/números).
+
+4. No celular do chip do bot, abra o WhatsApp:
+   Configurações (ou ⋮) > Aparelhos conectados > Conectar aparelho >
+   "Conectar com número de telefone" e digite o código.
+
+5. Quando aparecer "✅ Bot conectado!", adicione o número do bot no grupo
+   e mande  !menu
+
+IMPORTANTE
+----------
+- O bot só funciona enquanto essa janela estiver aberta e o PC ligado.
+- Para desligar: feche a janela (ou Ctrl + C).
+- Da próxima vez, só rodar de novo — não precisa de código.
+- Se der erro de conexão ou pedir para conectar de novo: apague a pasta
+  "auth" e repita o passo 2.
+- O código expira rápido. Se não der tempo, feche e abra de novo.
+- Não teste mandando comandos pelo próprio número do bot — ele ignora as
+  próprias mensagens. Use outro celular no grupo.
+
+COMANDOS NO GRUPO
+-----------------
+!menu        mostra todos os comandos
+!forca       jogo da forca (mande uma letra; ou !chute palavra)
+!quiz        pergunta com A/B/C/D, vale 10 pontos
+!bandeira    o bot manda uma bandeira e quem acertar o país primeiro ganha
+             10 pontos (5 depois da dica, que sai na metade do tempo)
+!adedonha    Stop! responda com: !r nome, animal, cidade, comida, objeto
+!stop        encerra a adedonha (só quem já respondeu)
+!eununca     frase de "Eu nunca"
+!vd          verdade ou desafio em rodadas: o bot sorteia alguém, a pessoa
+             responde "verdade" ou "desafio" (ou V / D), cumpre mandando a
+             resposta/foto/figurinha e o bot já chama o próximo.
+             90s pra escolher e 3 min pra cumprir, senão passa a vez.
+!pular       passa a vez de quem foi sorteado
+!verdade     pergunta de verdade (fora da rodada)
+!desafio     desafio (fora da rodada)
+!sorteio     sorteia um membro (ex.: !sorteio uma pizza)
+!ranking     placar de pontos do grupo (!ranking geral = soma de todos os jogos)
+!campeonato  placar da disputa. Admin começa com  !campeonato 100
+             (todos os jogos valem ponto; quem chegar a 100 primeiro vence)
+             e cancela com  !campeonato parar
+!parar       encerra o jogo atual
+!fig         foto ou vídeo curto vira figurinha (na legenda ou respondendo)
+!figsom      vídeo curto vira figurinha COM SOM (o áudio vai dentro da
+             figurinha, formato novo do WhatsApp). Só no Premium.
+
+PERSONALIZAR
+------------
+- Palavras da forca, perguntas do quiz, "eu nunca", verdades e desafios:
+  edite o arquivo dados.js (abre no Bloco de Notas).
+- Tempos e número do bot: arquivo config.js.
+- Depois de editar, feche e rode o bot de novo.

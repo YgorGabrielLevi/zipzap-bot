@@ -1,0 +1,29 @@
+O QUE FAZER SE O NÚMERO DO BOT FOR BANIDO OU CAIR
+=================================================
+
+O que NÃO se perde:
+- As assinaturas e os códigos ficam salvos no PC (licencas.json), presos a cada
+  GRUPO, não ao número. Quando o número novo voltar ao grupo, o premium continua.
+- O ranking e as configurações dos grupos também ficam.
+
+ANTES (prevenção — faça já):
+1. Compre o segundo chip e ative o WhatsApp Business nele num celular.
+   Use ele uns dias como pessoa normal (conversas, um grupo ou outro) antes de virar bot.
+2. Coloque o número dele no config.js, em NUMERO_RESERVA = '55DDDNUMERO'.
+   Ele passa a aparecer no !menu e no !plano para os clientes salvarem.
+3. Peça aos donos dos grupos para deixar o bot como ADMIN. Assim o bot guarda
+   o link de convite de cada grupo e consegue voltar sozinho.
+   Confira com !grupos (no privado do bot, do seu número).
+
+SE O NÚMERO CAIR:
+1. Abra o config.js e troque NUMERO_DO_BOT pelo número reserva.
+2. Renomeie a pasta "auth" para "auth-antigo" (não apague, por garantia).
+3. Feche a janela preta do bot e dê dois cliques no iniciar.bat.
+4. Digite o código de pareamento no WhatsApp Business do chip novo
+   (Aparelhos conectados > Conectar com número de telefone).
+5. No privado do bot NOVO, do seu número pessoal, mande:  !reentrar
+   O bot entra sozinho nos grupos que têm link salvo (um a cada 40s)
+   e avisa que voltou.
+6. Nos grupos sem link salvo, os clientes adicionam o número reserva na mão
+   (por isso ele aparece no menu).
+7. Compre um novo chip reserva e repita o "ANTES".
